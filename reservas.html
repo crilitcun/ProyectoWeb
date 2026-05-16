@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Rural Lucera</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/formulario.css">
+  <link rel="stylesheet" href="css/calendario.css">
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">
+    <h1>Casa Rural Lucera</h1>
+  </div>
+
+<nav class="nav">
+  <a href="index.html#hogar" data-i18n="menu_home">Nuestro Hogar</a>
+  <a href="index.html#estancias" data-i18n="menu_rooms">Estancias</a>
+  <a href="index.html#entorno" data-i18n="menu_env">Entorno</a>
+  <a href="reservas.html" data-i18n="menu_booking">Reservas</a>
+  <a href="index.html#contacto" data-i18n="menu_contact">Contáctanos</a>
+</nav>
+
+  <div class="lang-switch">
+    <button class="lang-btn" data-lang="es"><img src="img/es.png" alt="Español"></button>
+    <button class="lang-btn" data-lang="fr"><img src="img/fr.png" alt="Français"></button>
+    <button class="lang-btn" data-lang="eu"><img src="img/eu.png" alt="Euskera"></button>
+  </div>
+</header>
+
+<!-- HERO PRINCIPAL -->
+<section class="hero">
+  <img src="img/casa.jpg" alt="Casa Rural Lucera" class="hero-img">
+
+  <div class="hero-text">
+    <h1 data-i18n="hero_title">Bienvenido a Casa Rural Lucera Bardenas</h1>
+
+    <p data-i18n="hero_desc">
+      Una vez ricibida la solicitud, se verifica la disponibilidad dela fechas indicadas. En un plazo maximo de 24 horas, recibiras una respuesta por correo electronico con todo la informacion necesaria para completar tu reserva.
+    </p>
+
+   <!--  <a href="#reservas" class="btn-reserva" data-i18n="hero_btn">Solicitud de Reserva</a> -->
+  </div>
+</section>
+
+<!-- SECCIÓN DE RESERVAS -->
+<section id="reservas" class="reservas">
+
+  <h2>Disponibilidad</h2>
+  <p>Consulta el calendario para ver las fechas disponibles antes de enviar tu solicitud.</p>
+
+  <!-- Calendario -->
+  <div id="calendar"></div>
+
+  <h2>Solicitud de Reserva</h2>
+  <p>Rellena el formulario y te responderemos en menos de 24 horas.</p>
+
+  <form id="form-reserva" class="form-reserva">
+
+    <label>Nombre</label>
+    <input type="text" name="nombre" required>
+
+    <label>Teléfono</label>
+    <input type="text" name="telefono" required>
+
+    <label>Correo electrónico</label>
+    <input type="email" name="correo" required>
+
+    <label>Número de huéspedes</label>
+    <input type="number" name="huespedes" min="1" max="12" required>
+
+    <label>Fecha de entrada</label>
+    <input type="date" name="fechaIni" required>
+
+    <label>Fecha de salida</label>
+    <input type="date" name="fechaFin" required>
+
+    <label>Mensaje</label>
+    <textarea name="mensaje" placeholder="Escribe aquí cualquier duda o petición"></textarea>
+
+    <button type="submit" class="btn-reserva">Enviar solicitud</button>
+  </form>
+
+</section>
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <div class="footer-icon">📞</div>
+      <h3>Teléfono</h3>
+      <p>+34 620 14 58 68</p>
+      <p>+34 630 01 49 56</p>
+    </div>
+
+    <div class="footer-box">
+      <div class="footer-icon">📍</div>
+      <h3>Dirección</h3>
+      <p>Calle Romero, 4</p>
+      <p>Valtierra, 31514</p>
+      <p>Navarra</p>
+    </div>
+
+    <div class="footer-box">
+      <div class="footer-icon">✉️</div>
+      <h3>Correo electrónico</h3>
+      <p>reservas@luceracasabardenas.com</p>
+    </div>
+
+    <div class="footer-box">
+      <div class="footer-icon">
+        <img src="img/instagram.png" alt="Instagram">
+      </div>
+      <h3>Síguenos</h3>
+      <p>
+        <a href="https://www.instagram.com/luceraalojamiento" target="_blank">
+          @luceraalojamiento
+        </a>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 luceracasabardenas.com
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+
+<!-- FullCalendar -->
+<link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+<script src="js/calendario.js"></script>
+<script src="js/formulario.js"></script>
+
+</body>
+</html>

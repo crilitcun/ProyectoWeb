@@ -1,0 +1,52 @@
+/* ============================
+   ESTILOS PARA FULLCALENDAR
+   ============================ */
+
+#calendar {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Título del mes */
+.fc-toolbar-title {
+  font-size: 1.8rem !important;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Botones del calendario */
+.fc-button {
+  background: #4a7c59 !important;
+  border: none !important;
+  color: white !important;
+  padding: 8px 14px !important;
+  border-radius: 6px !important;
+  font-size: 0.9rem !important;
+}
+
+.fc-button:hover {
+  background: #3a6347 !important;
+}
+
+/* Días del calendario */
+.fc-daygrid-day {
+  background: #fafafa;
+}
+
+.fc-daygrid-day:hover {
+  background: #f0f0f0;
+}
+
+/* Eventos (reservado) */
+.fc-event {
+  background: #c0392b !important;
+  border: none !important;
+  color: white !important;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 2px 4px;
+}

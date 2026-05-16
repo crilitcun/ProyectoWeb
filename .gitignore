@@ -1,0 +1,8 @@
+# No subir archivo de entorno
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+

@@ -1,0 +1,67 @@
+/* ============================
+   FORMULARIO DE RESERVA
+   ============================ */
+
+.form-reserva {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-reserva label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: -10px;
+}
+
+.form-reserva input,
+.form-reserva textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #fafafa;
+}
+
+.form-reserva input:focus,
+.form-reserva textarea:focus {
+  outline: none;
+  border-color: #4a7c59;
+  background: #fff;
+}
+
+.form-reserva textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-reserva button {
+  background: #4a7c59;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.form-reserva button:hover {
+  background: #3a6347;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .form-reserva {
+    padding: 20px;
+  }
+}
